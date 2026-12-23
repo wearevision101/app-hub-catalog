@@ -26,6 +26,29 @@
       ],
       "featured": true,
       "updatedAt": "2026-12-23"
+    },
+    {
+      "id": "wledremote",
+      "name": "WLED Remote",
+      "packageName": "ro.wledremote",
+      "tagline": "Controlează-ți WLED-ul. Simplu și frumos.",
+      "description": "Controlează-ți tabloul LED cu WLED din telefon — culori, efecte, preseturi și text.\r\n\r\nDescriere completă\r\n\r\nWLED Remote e telecomanda modernă pentru tablourile și benzile tale LED care rulează WLED pe ESP32/ESP8266. Se conectează local, în aceeași rețea Wi-Fi, și îți dă control complet, într-o interfață colorată și ușor de folosit.\r\n\r\nCe poți face:\r\n\r\n🔍 Descoperire automată a tablourilor în rețea (sau adaugi manual un IP)\r\n🏠 Pagină principală tip dashboard, cu stare live și pornit/oprit direct pe card\r\n🎨 Culoare, luminozitate, culoare secundară și fundal\r\n✨ Efecte și palete, cu viteză și intensitate\r\n⭐ Preseturi salvate pe placă, cu aplicare dintr-o atingere\r\n⏱️ Timer de stingere (estompează lumina după X minute)\r\n🔤 Text derulant pentru panouri matrice, cu poziție, direcție și buclă continuă\r\n🌈 Rotație automată a preseturilor, sincronizare între tablouri, stare & consum estimat\r\n🪟 Două teme la alegere: Glassy (modern, translucid) și Clasic\r\n\r\nRapidă, fără cont și fără cloud — totul se întâmplă local, între telefon și tabloul tău.\r\n\r\nNecesită un dispozitiv cu WLED instalat, pe aceeași rețea Wi-Fi.",
+      "category": "Home Control",
+      "developer": "Vision 101",
+      "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/wledremote.png",
+      "versionName": "0.1.0",
+      "versionCode": 1,
+      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/wledremote-v0.1.0-1/wledremote-0.1.0.apk",
+      "apkSize": 11223188,
+      "screenshots": [
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-1.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-2.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-3.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-4.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-5.jpg"
+      ],
+      "featured": false,
+      "updatedAt": "2026-12-23"
     }
   ]
 }
