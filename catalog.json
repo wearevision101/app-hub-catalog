@@ -56,7 +56,7 @@
       "packageName": "com.lpgfinder",
       "tagline": "Hartă cu stații GPL, prețuri de la comunitate, alerte și navigare.",
       "description": "Cauți GPL și nu știi unde e cel mai aproape sau cel mai ieftin? GPL Finder îți arată pe hartă stațiile de GPL din jurul tău, cu prețurile puse chiar de șoferii care au alimentat acolo.\n\nCe poți face\n\nVezi stațiile GPL pe hartă, cu prețul, rețeaua și poze.\nAdaugi stații noi sau servicii auto cu GPL și corectezi prețul sau numele când se schimbă.\nCitești și scrii recenzii, ca să știi la ce stație merită să mergi.\nPornești navigarea direct din aplicație, sau cu Google Maps ori Waze, după preferință.\nPrimești alerte când treci prin apropierea unei stații GPL.\nFolosești asistentul pentru mașină: calculator de bord, autonomie și consum.\n\nFăcută pentru șoferi\n\nStațiile se actualizează în timp real, deci vezi schimbările de preț în aceeași clipă în care sunt făcute de alții.\nTemă clasică sau transparentă, plus mod întunecat pentru condus noaptea.\nDisponibilă în română și engleză.\nGratuită, cu reclame.\n\nFiecare preț și fiecare stație adăugată ajută și pe alți șoferi. Intră în comunitate și lasă drumul mai ieftin pentru toți.\n\nNotă: prețurile sunt introduse de utilizatori și pot diferi de cele de la pompă.",
-      "category": "Altele",
+      "category": "Harta si Navigatie",
       "developer": "Vision 101",
       "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/lpgfinder.png",
       "versionName": "1.7",
