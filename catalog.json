@@ -74,6 +74,30 @@
       ],
       "featured": true,
       "updatedAt": "2026-12-23"
+    },
+    {
+      "id": "simulatorexamene",
+      "name": "Simulator Examene",
+      "packageName": "com.wearevision.simulatorexamene",
+      "tagline": "Simulări pentru Evaluarea Națională și Bacalaureat, cu subiecte oficiale.",
+      "description": "Pregătește-te pentru Evaluarea Națională și Bacalaureat cu subiectele oficiale, rezolvate în condiții de examen.\r\n\r\n📝 Simulări ca la examen. Subiecte oficiale (modele, sesiuni, simulări naționale), cu cronometru și barem. La final vezi nota, unde ai greșit și explicațiile.\r\n\r\n🎯 Exerciții pe capitole. Repetă exact ce nu-ți iese, cu explicație la fiecare răspuns. Provocarea zilei te ține în formă în doar câteva minute.\r\n\r\n🔥 Seria ta de zile și progresul. Vezi cum îți cresc notele de la o săptămână la alta și ce materie mai are nevoie de atenție.\r\n\r\n📌 Notițele mele. Un panou cu post-it-uri pentru formule, greșeli de reținut și idei.\r\n\r\n🌍 Și pentru limba maternă. Subiecte pentru maghiară, germană, croată, italiană, slovacă, sârbă, ucraineană și rromani, plus româna pentru școlile cu predare în limba maghiară.\r\n\r\n🧑‍🏫 Pentru profesori. Clase cu cod, teme cu termen, clasament și sesiuni live cu chat moderat și întrebări în timp real. Profesorii pot crea teste proprii și le pot propune pentru toată țara.\r\n\r\n👪 Pentru părinți. Acordul pentru conturile copiilor sub 16 ani, rezultatele lor și un raport săptămânal.\r\n\r\nTotul se salvează în cont, deci regăsești progresul și dacă schimbi telefonul.",
+      "category": "Educatie",
+      "developer": "Vision 101",
+      "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/simulatorexamene.png",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/simulatorexamene-v1.0-1/simulatorexamene-1.0.apk",
+      "apkSize": 8220175,
+      "screenshots": [
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-1.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-2.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-3.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-4.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-5.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-6.jpg"
+      ],
+      "featured": false,
+      "updatedAt": "2026-12-23"
     }
   ]
 }
