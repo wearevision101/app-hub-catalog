@@ -102,6 +102,26 @@
       "featured": false,
       "updatedAt": "2026-12-24",
       "public": false
+    },
+    {
+      "id": "apphub",
+      "name": "App Hub",
+      "packageName": "ro.apphub",
+      "tagline": "Your next favorite app store.",
+      "description": "pp Hub e un magazin de aplicații Android ușor și rapid. Găsești toate aplicațiile într-un singur loc, le instalezi dintr-un tap și ești anunțat când apare o versiune nouă. Fără conturi complicate, fără cluttered — doar aplicațiile, curat și organizat pe categorii.\r\n\r\nLungă (cu funcții, pentru pagina de descărcare):\r\n\r\nApp Hub îți aduce toate aplicațiile într-un singur magazin, simplu și modern.\r\n\r\n📲 Instalare și actualizare dintr-un tap\r\n🔔 Notificări când ai actualizări disponibile\r\n🗂️ Aplicații organizate pe categorii, ușor de răsfoit\r\n🔄 Trage în jos pentru a reîmprospăta lista oricând\r\n🪶 Ușor, rapid, fără bloatware\r\n\r\nDescarcă App Hub, permite o dată instalarea din surse necunoscute și ai tot ce-ți trebuie la îndemână.",
+      "category": "Librarie aplicatii",
+      "developer": "Vision 101",
+      "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/apphub-1798115243500.png",
+      "versionName": "1.1",
+      "versionCode": 2,
+      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/apphub-v1.1-2/apphub-1.1.apk",
+      "apkSize": 12846211,
+      "screenshots": [
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/apphub-1-1798115243500.jpg"
+      ],
+      "featured": false,
+      "public": false,
+      "updatedAt": "2026-12-24"
     }
   ]
 }
