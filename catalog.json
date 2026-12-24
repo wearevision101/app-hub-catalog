@@ -1,103 +1,104 @@
 {
-    "updatedAt": "2026-12-23",
-    "apps": [
-        {
-            "id": "launcher",
-            "name": "Your Next Launcher",
-            "packageName": "com.yournext.launcher",
-            "tagline": "Looking for an all in one launcher? ",
-            "description": "Your Next Launcher turns your home screen into a tidy, fast and beautiful space. You can customize everything, from icon shapes to what shows in every panel.\n\nA smart home screen\n\nPages with icons, folders and widgets, plus an easy page editor\nMove an icon or widget and the others make room on their own\nSelection mode: pick several icons, even across pages, and move, group or remove them at once\nWidget stacks you flip through with a swipe\nElegant folders that open with an animation from their icon\n\nThree ways to keep your apps\n\nAn app drawer with search and suggestions\nAll apps on the home screen\nApp Categories: apps grouped automatically\n\nUniversal search\nFind apps, shortcuts, contacts and settings, do calculations or search the web, all from one bar.\n\nThe left page\nDate and weather, quick tools (flashlight, alarm, timer, calculator, camera), suggested apps, today's screen time, a checklist note and your widgets. You choose which sections show and in what order.\n\nSide panel\nA handle on the screen edge with your favorite apps and 4 tools of your choice: screenshot, lock, Internet, Bluetooth, volume, quick settings and more.\n\nPrivacy and control\n\nA fingerprint-protected private space for apps you want to keep to yourself\nApp lock with fingerprint\nDaily time limits for apps\nHide apps from the drawer\n\nYour look\n\nIcon shapes and sizes, icon packs and hidden labels\nLight or dark theme and accent colors\nA wallpaper that moves with your pages\nAt a glance: date, weather and events at the top\n\nGestures and shortcuts\nDouble-tap to lock, swipe for notifications or search, and app shortcuts on long-press.\n\nMade for tablets too\nA dedicated mode with a compact dock with recent apps, a narrower drawer and centered search.\n\nEasy to switch\nBackup and restore. You can also import your layout from other launchers.\n\nYour Next Launcher Pro\nOne payment, no subscription. Unlocks the glass theme, transparent icons, page effects, the evening profile, the side panel and widget stack auto-rotation. Try it free for 7 days.\n\nPrivacy\nNo ads. Usage data stays on your phone. The accessibility service is used only for features you turn on (screen lock, screenshot, gestures) and does not read screen content.",
-            "category": "Launchers",
-            "developer": "Vision 101",
-            "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/launcher.png",
-            "versionName": "0.9.0-beta",
-            "versionCode": 2,
-            "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/launcher-v0.9.0-beta-2/launcher-0.9.0-beta.apk",
-            "apkSize": 8640419,
-            "screenshots": [
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-1.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-2.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-3.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-4.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-5.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-6.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-7.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-8.jpg"
-            ],
-            "featured": true,
-            "updatedAt": "2026-12-23"
-        },
-        {
-            "id": "wledremote",
-            "name": "WLED Remote",
-            "packageName": "ro.wledremote",
-            "tagline": "Controlează-ți WLED-ul. Simplu și frumos.",
-            "description": "WLED Remote e telecomanda modernă pentru tablourile și benzile tale LED care rulează WLED pe ESP32/ESP8266. Se conectează local, în aceeași rețea Wi-Fi, și îți dă control complet, într-o interfață colorată și ușor de folosit.\r\n\r\nCe poți face:\r\n\r\n🔍 Descoperire automată a tablourilor în rețea (sau adaugi manual un IP)\r\n🏠 Pagină principală tip dashboard, cu stare live și pornit/oprit direct pe card\r\n🎨 Culoare, luminozitate, culoare secundară și fundal\r\n✨ Efecte și palete, cu viteză și intensitate\r\n⭐ Preseturi salvate pe placă, cu aplicare dintr-o atingere\r\n⏱️ Timer de stingere (estompează lumina după X minute)\r\n🔤 Text derulant pentru panouri matrice, cu poziție, direcție și buclă continuă\r\n🌈 Rotație automată a preseturilor, sincronizare între tablouri, stare & consum estimat\r\n🪟 Două teme la alegere: Glassy (modern, translucid) și Clasic\r\n\r\nRapidă, fără cont și fără cloud — totul se întâmplă local, între telefon și tabloul tău.\r\n\r\nNecesită un dispozitiv cu WLED instalat, pe aceeași rețea Wi-Fi.",
-            "category": "Smart Home",
-            "developer": "Vision 101",
-            "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/wledremote.png",
-            "versionName": "0.1.0",
-            "versionCode": 1,
-            "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/wledremote-v0.1.0-1/wledremote-0.1.0.apk",
-            "apkSize": 11223188,
-            "screenshots": [
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-1.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-2.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-3.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-4.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-5.jpg"
-            ],
-            "featured": false,
-            "updatedAt": "2026-12-23"
-        },
-        {
-            "id": "lpgfinder",
-            "name": "GPL Finder",
-            "packageName": "com.lpgfinder",
-            "tagline": "Hartă cu stații GPL, prețuri de la comunitate, alerte și navigare.",
-            "description": "Cauți GPL și nu știi unde e cel mai aproape sau cel mai ieftin? GPL Finder îți arată pe hartă stațiile de GPL din jurul tău, cu prețurile puse chiar de șoferii care au alimentat acolo.\n\nCe poți face\n\n• Vezi stațiile GPL pe hartă, cu prețul, rețeaua și poze.\n• Adaugi stații noi sau servicii auto cu GPL și corectezi prețul sau numele când se schimbă.\n• Citești și scrii recenzii, ca să știi la ce stație merită să mergi.\n• Pornești navigarea direct din aplicație, sau cu Google Maps ori Waze, după preferință.\n• Primești alerte când treci prin apropierea unei stații GPL.\n• Folosești asistentul pentru mașină: calculator de bord, autonomie și consum.\n\nFăcută pentru șoferi\n\n• Stațiile se actualizează în timp real, deci vezi schimbările de preț în aceeași clipă în care sunt făcute de alții.\n• Temă clasică sau transparentă, plus mod întunecat pentru condus noaptea.\n• Disponibilă în română și engleză.\n\nGratuită, cu reclame.\n\nFiecare preț și fiecare stație adăugată ajută și pe alți șoferi. Intră în comunitate și lasă drumul mai ieftin pentru toți.\n\nNotă: prețurile sunt introduse de utilizatori și pot diferi de cele de la pompă.",
-            "category": "Hartă si Navigație",
-            "developer": "Vision 101",
-            "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/lpgfinder.png",
-            "versionName": "1.7",
-            "versionCode": 7,
-            "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/lpgfinder-v1.7-7/lpgfinder-1.7.apk",
-            "apkSize": 14814472,
-            "screenshots": [
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-1.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-2.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-3.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-4.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-5.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-6.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-7.jpg"
-            ],
-            "featured": true,
-            "updatedAt": "2026-12-23"
-        },
-        {
-            "id": "simulatorexamene",
-            "name": "Simulator Examene",
-            "packageName": "com.wearevision.simulatorexamene",
-            "tagline": "Simulări pentru Evaluarea Națională și Bacalaureat, cu subiecte oficiale.",
-            "description": "Pregătește-te pentru Evaluarea Națională și Bacalaureat cu subiectele oficiale, rezolvate în condiții de examen.\r\n\r\n📝 Simulări ca la examen. Subiecte oficiale (modele, sesiuni, simulări naționale), cu cronometru și barem. La final vezi nota, unde ai greșit și explicațiile.\r\n\r\n🎯 Exerciții pe capitole. Repetă exact ce nu-ți iese, cu explicație la fiecare răspuns. Provocarea zilei te ține în formă în doar câteva minute.\r\n\r\n🔥 Seria ta de zile și progresul. Vezi cum îți cresc notele de la o săptămână la alta și ce materie mai are nevoie de atenție.\r\n\r\n📌 Notițele mele. Un panou cu post-it-uri pentru formule, greșeli de reținut și idei.\r\n\r\n🌍 Și pentru limba maternă. Subiecte pentru maghiară, germană, croată, italiană, slovacă, sârbă, ucraineană și rromani, plus româna pentru școlile cu predare în limba maghiară.\r\n\r\n🧑‍🏫 Pentru profesori. Clase cu cod, teme cu termen, clasament și sesiuni live cu chat moderat și întrebări în timp real. Profesorii pot crea teste proprii și le pot propune pentru toată țara.\r\n\r\n👪 Pentru părinți. Acordul pentru conturile copiilor sub 16 ani, rezultatele lor și un raport săptămânal.\r\n\r\nTotul se salvează în cont, deci regăsești progresul și dacă schimbi telefonul.",
-            "category": "Educatie",
-            "developer": "Vision 101",
-            "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/simulatorexamene.png",
-            "versionName": "1.0",
-            "versionCode": 1,
-            "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/simulatorexamene-v1.0-1/simulatorexamene-1.0.apk",
-            "apkSize": 8220175,
-            "screenshots": [
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-1.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-2.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-3.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-4.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-5.jpg",
-                "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-6.jpg"
-            ],
-            "featured": false,
-            "updatedAt": "2026-12-23"
-        }
-    ]
+  "updatedAt": "2026-12-24",
+  "apps": [
+    {
+      "id": "launcher",
+      "name": "Your Next Launcher",
+      "packageName": "com.yournext.launcher",
+      "tagline": "Looking for an all in one launcher? ",
+      "description": "Your Next Launcher turns your home screen into a tidy, fast and beautiful space. You can customize everything, from icon shapes to what shows in every panel.\n\nA smart home screen\n\nPages with icons, folders and widgets, plus an easy page editor\nMove an icon or widget and the others make room on their own\nSelection mode: pick several icons, even across pages, and move, group or remove them at once\nWidget stacks you flip through with a swipe\nElegant folders that open with an animation from their icon\n\nThree ways to keep your apps\n\nAn app drawer with search and suggestions\nAll apps on the home screen\nApp Categories: apps grouped automatically\n\nUniversal search\nFind apps, shortcuts, contacts and settings, do calculations or search the web, all from one bar.\n\nThe left page\nDate and weather, quick tools (flashlight, alarm, timer, calculator, camera), suggested apps, today's screen time, a checklist note and your widgets. You choose which sections show and in what order.\n\nSide panel\nA handle on the screen edge with your favorite apps and 4 tools of your choice: screenshot, lock, Internet, Bluetooth, volume, quick settings and more.\n\nPrivacy and control\n\nA fingerprint-protected private space for apps you want to keep to yourself\nApp lock with fingerprint\nDaily time limits for apps\nHide apps from the drawer\n\nYour look\n\nIcon shapes and sizes, icon packs and hidden labels\nLight or dark theme and accent colors\nA wallpaper that moves with your pages\nAt a glance: date, weather and events at the top\n\nGestures and shortcuts\nDouble-tap to lock, swipe for notifications or search, and app shortcuts on long-press.\n\nMade for tablets too\nA dedicated mode with a compact dock with recent apps, a narrower drawer and centered search.\n\nEasy to switch\nBackup and restore. You can also import your layout from other launchers.\n\nYour Next Launcher Pro\nOne payment, no subscription. Unlocks the glass theme, transparent icons, page effects, the evening profile, the side panel and widget stack auto-rotation. Try it free for 7 days.\n\nPrivacy\nNo ads. Usage data stays on your phone. The accessibility service is used only for features you turn on (screen lock, screenshot, gestures) and does not read screen content.",
+      "category": "Launchers",
+      "developer": "Vision 101",
+      "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/launcher.png",
+      "versionName": "0.9.0-beta",
+      "versionCode": 2,
+      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/launcher-v0.9.0-beta-2/launcher-0.9.0-beta.apk",
+      "apkSize": 8640419,
+      "screenshots": [
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-1.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-2.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-3.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-4.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-5.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-6.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-7.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-8.jpg"
+      ],
+      "featured": true,
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "id": "wledremote",
+      "name": "WLED Remote",
+      "packageName": "ro.wledremote",
+      "tagline": "Controlează-ți WLED-ul. Simplu și frumos.",
+      "description": "WLED Remote e telecomanda modernă pentru tablourile și benzile tale LED care rulează WLED pe ESP32/ESP8266. Se conectează local, în aceeași rețea Wi-Fi, și îți dă control complet, într-o interfață colorată și ușor de folosit.\r\n\r\nCe poți face:\r\n\r\n🔍 Descoperire automată a tablourilor în rețea (sau adaugi manual un IP)\r\n🏠 Pagină principală tip dashboard, cu stare live și pornit/oprit direct pe card\r\n🎨 Culoare, luminozitate, culoare secundară și fundal\r\n✨ Efecte și palete, cu viteză și intensitate\r\n⭐ Preseturi salvate pe placă, cu aplicare dintr-o atingere\r\n⏱️ Timer de stingere (estompează lumina după X minute)\r\n🔤 Text derulant pentru panouri matrice, cu poziție, direcție și buclă continuă\r\n🌈 Rotație automată a preseturilor, sincronizare între tablouri, stare & consum estimat\r\n🪟 Două teme la alegere: Glassy (modern, translucid) și Clasic\r\n\r\nRapidă, fără cont și fără cloud — totul se întâmplă local, între telefon și tabloul tău.\r\n\r\nNecesită un dispozitiv cu WLED instalat, pe aceeași rețea Wi-Fi.",
+      "category": "Smart Home",
+      "developer": "Vision 101",
+      "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/wledremote.png",
+      "versionName": "0.1.0",
+      "versionCode": 1,
+      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/wledremote-v0.1.0-1/wledremote-0.1.0.apk",
+      "apkSize": 11223188,
+      "screenshots": [
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-1.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-2.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-3.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-4.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/wledremote-5.jpg"
+      ],
+      "featured": false,
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "id": "lpgfinder",
+      "name": "GPL Finder",
+      "packageName": "com.lpgfinder",
+      "tagline": "Hartă cu stații GPL, prețuri de la comunitate, alerte și navigare.",
+      "description": "Cauți GPL și nu știi unde e cel mai aproape sau cel mai ieftin? GPL Finder îți arată pe hartă stațiile de GPL din jurul tău, cu prețurile puse chiar de șoferii care au alimentat acolo.\n\nCe poți face\n\n• Vezi stațiile GPL pe hartă, cu prețul, rețeaua și poze.\n• Adaugi stații noi sau servicii auto cu GPL și corectezi prețul sau numele când se schimbă.\n• Citești și scrii recenzii, ca să știi la ce stație merită să mergi.\n• Pornești navigarea direct din aplicație, sau cu Google Maps ori Waze, după preferință.\n• Primești alerte când treci prin apropierea unei stații GPL.\n• Folosești asistentul pentru mașină: calculator de bord, autonomie și consum.\n\nFăcută pentru șoferi\n\n• Stațiile se actualizează în timp real, deci vezi schimbările de preț în aceeași clipă în care sunt făcute de alții.\n• Temă clasică sau transparentă, plus mod întunecat pentru condus noaptea.\n• Disponibilă în română și engleză.\n\nGratuită, cu reclame.\n\nFiecare preț și fiecare stație adăugată ajută și pe alți șoferi. Intră în comunitate și lasă drumul mai ieftin pentru toți.\n\nNotă: prețurile sunt introduse de utilizatori și pot diferi de cele de la pompă.",
+      "category": "Hartă si Navigație",
+      "developer": "Vision 101",
+      "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/lpgfinder.png",
+      "versionName": "1.7",
+      "versionCode": 7,
+      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/lpgfinder-v1.7-7/lpgfinder-1.7.apk",
+      "apkSize": 14814472,
+      "screenshots": [
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-1.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-2.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-3.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-4.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-5.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-6.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-7.jpg"
+      ],
+      "featured": true,
+      "updatedAt": "2026-12-24",
+      "public": true
+    },
+    {
+      "id": "simulatorexamene",
+      "name": "Simulator Examene",
+      "packageName": "com.wearevision.simulatorexamene",
+      "tagline": "Simulări pentru Evaluarea Națională și Bacalaureat, cu subiecte oficiale.",
+      "description": "Pregătește-te pentru Evaluarea Națională și Bacalaureat cu subiectele oficiale, rezolvate în condiții de examen.\r\n\r\n📝 Simulări ca la examen. Subiecte oficiale (modele, sesiuni, simulări naționale), cu cronometru și barem. La final vezi nota, unde ai greșit și explicațiile.\r\n\r\n🎯 Exerciții pe capitole. Repetă exact ce nu-ți iese, cu explicație la fiecare răspuns. Provocarea zilei te ține în formă în doar câteva minute.\r\n\r\n🔥 Seria ta de zile și progresul. Vezi cum îți cresc notele de la o săptămână la alta și ce materie mai are nevoie de atenție.\r\n\r\n📌 Notițele mele. Un panou cu post-it-uri pentru formule, greșeli de reținut și idei.\r\n\r\n🌍 Și pentru limba maternă. Subiecte pentru maghiară, germană, croată, italiană, slovacă, sârbă, ucraineană și rromani, plus româna pentru școlile cu predare în limba maghiară.\r\n\r\n🧑‍🏫 Pentru profesori. Clase cu cod, teme cu termen, clasament și sesiuni live cu chat moderat și întrebări în timp real. Profesorii pot crea teste proprii și le pot propune pentru toată țara.\r\n\r\n👪 Pentru părinți. Acordul pentru conturile copiilor sub 16 ani, rezultatele lor și un raport săptămânal.\r\n\r\nTotul se salvează în cont, deci regăsești progresul și dacă schimbi telefonul.",
+      "category": "Educatie",
+      "developer": "Vision 101",
+      "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/simulatorexamene.png",
+      "versionName": "1.0",
+      "versionCode": 1,
+      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/simulatorexamene-v1.0-1/simulatorexamene-1.0.apk",
+      "apkSize": 8220175,
+      "screenshots": [
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-1.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-2.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-3.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-4.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-5.jpg",
+        "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/simulatorexamene-6.jpg"
+      ],
+      "featured": false,
+      "updatedAt": "2026-12-23"
+    }
+  ]
 }
