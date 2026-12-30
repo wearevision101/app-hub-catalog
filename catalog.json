@@ -10,11 +10,12 @@
       "changelog": "",
       "category": "Launchers",
       "developer": "Vision 101",
-      "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/launcher.png",
-      "versionName": "0.9.0-beta",
-      "versionCode": 2,
-      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/launcher-v0.9.0-beta-2/launcher-0.9.0-beta.apk",
-      "apkSize": 8640419,
+      "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/launcher-1798634993357.png",
+      "iconAuto": false,
+      "versionName": "1.0",
+      "versionCode": 3,
+      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/launcher-v1.0-3/launcher-1.0.apk",
+      "apkSize": 8751527,
       "screenshots": [
         "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-1.jpg",
         "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/launcher-2.jpg",
@@ -27,7 +28,7 @@
       ],
       "featured": true,
       "public": true,
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "wledremote",
