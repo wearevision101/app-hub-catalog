@@ -64,10 +64,11 @@
       "category": "Hartă si Navigație",
       "developer": "Vision 101",
       "iconUrl": "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/icons/lpgfinder-1798466208407.jpg",
-      "versionName": "1.8",
-      "versionCode": 8,
-      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/lpgfinder-v1.8-8/lpgfinder-1.8.apk",
-      "apkSize": 14814472,
+      "iconAuto": false,
+      "versionName": "1.9",
+      "versionCode": 9,
+      "apkUrl": "https://github.com/wearevision101/app-hub-catalog/releases/download/lpgfinder-v1.9-9/lpgfinder-1.9.apk",
+      "apkSize": 14814896,
       "screenshots": [
         "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-1.jpg",
         "https://raw.githubusercontent.com/wearevision101/app-hub-catalog/main/screenshots/lpgfinder-2.jpg",
@@ -79,7 +80,7 @@
       ],
       "featured": true,
       "public": true,
-      "updatedAt": "2026-12-28"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "simulatorexamene",
